@@ -1,0 +1,463 @@
+{
+    "mission": "Forge of the Molten Vein",
+    "language": "en",
+    "model": "tts_models/multilingual/multi-dataset/xtts_v2",
+    "generation": {
+        "do_sample": false
+    },
+    "speakers": {
+        "INQUISITOR": "voices/inquisitor.wav",
+        "TECHNICIAN": "voices/technician.mp3",
+        "SPACE_MARINE": "voices/space_marine.wav"
+    },
+    "lines": [
+        {
+            "id": "LSM_OPEN_001",
+            "stage": "opening",
+            "speaker": "INQUISITOR",
+            "trigger": "mission_start",
+            "text": "Welcome to the lower levels of the Forge of the Molten Vein. This facility has ceased all communication with the Imperium. You will determine why.",
+            "optional": false
+        },
+        {
+            "id": "LSM_OPEN_002",
+            "stage": "opening",
+            "speaker": "INQUISITOR",
+            "trigger": "after_OPEN_001",
+            "text": "I have suspicions concerning what happened here. For now, they are mine to keep.",
+            "optional": false
+        },
+        {
+            "id": "LSM_OPEN_003",
+            "stage": "opening",
+            "speaker": "TECHNICIAN",
+            "trigger": "lift_failure",
+            "text": "Your lift is losing power! The drive system is failing. I can't bring it back up in this condition.",
+            "optional": false
+        },
+        {
+            "id": "LSM_OPEN_004",
+            "stage": "opening",
+            "speaker": "INQUISITOR",
+            "trigger": "after_lift_failure",
+            "text": "Then we have no time to waste. Secure the landing while we attempt to restore the lift and identify the threat.",
+            "optional": false
+        },
+        {
+            "id": "LSM_W1_001",
+            "stage": "wave_1",
+            "speaker": "SPACE_MARINE",
+            "trigger": "wave_start",
+            "text": "Tyranids. Weapons free.",
+            "optional": true
+        },
+        {
+            "id": "LSM_W1_002",
+            "stage": "wave_1",
+            "speaker": "INQUISITOR",
+            "trigger": "wave_cleared",
+            "text": "Tyranids. That confirms one of my suspicions.",
+            "optional": false
+        },
+        {
+            "id": "LSM_W1_003",
+            "stage": "wave_1",
+            "speaker": "INQUISITOR",
+            "trigger": "after_W1_002",
+            "text": "We won't be able to evacuate you the way you came in. The lift is beyond remote repair.",
+            "optional": false
+        },
+        {
+            "id": "LSM_W1_004",
+            "stage": "wave_1",
+            "speaker": "INQUISITOR",
+            "trigger": "after_W1_003",
+            "text": "We are sending you a technician. Secure the nearest area and prepare to advance.",
+            "optional": false
+        },
+        {
+            "id": "LSM_W2_001",
+            "stage": "wave_2",
+            "speaker": "INQUISITOR",
+            "trigger": "wave_start",
+            "text": "The swarm is growing. Do not allow it to overwhelm your position.",
+            "optional": false
+        },
+        {
+            "id": "LSM_W2_002",
+            "stage": "wave_2",
+            "speaker": "TECHNICIAN",
+            "trigger": "technician_arrives",
+            "text": "I'm through the maintenance passage. The lift is beyond repair.",
+            "optional": false
+        },
+        {
+            "id": "LSM_W2_003",
+            "stage": "wave_2",
+            "speaker": "INQUISITOR",
+            "trigger": "after_W2_002",
+            "text": "You will accompany the squad. Protect him. You will not find your way out of this facility without his knowledge.",
+            "optional": false
+        },
+        {
+            "id": "LSM_W2_004",
+            "stage": "wave_2",
+            "speaker": "TECHNICIAN",
+            "trigger": "after_W2_003",
+            "text": "I'll do my best. Just try not to let anything tear me apart while I'm working.",
+            "optional": true
+        },
+        {
+            "id": "LSM_W3_001",
+            "stage": "wave_3",
+            "speaker": "TECHNICIAN",
+            "trigger": "termagants_spotted",
+            "text": "Ranged bioforms! They're firing from the walkways above us!",
+            "optional": false
+        },
+        {
+            "id": "LSM_W3_002",
+            "stage": "wave_3",
+            "speaker": "INQUISITOR",
+            "trigger": "termagants_spotted",
+            "text": "Do not remain exposed. Eliminate the ranged organisms and secure the control platform.",
+            "optional": false
+        },
+        {
+            "id": "LSM_W3_003",
+            "stage": "wave_3",
+            "speaker": "TECHNICIAN",
+            "trigger": "wave_cleared",
+            "text": "These controls regulate the lower industrial passages. If I can restore power, we may be able to open a route deeper into the facility.",
+            "optional": false
+        },
+        {
+            "id": "LSM_W4_001",
+            "stage": "wave_4",
+            "speaker": "INQUISITOR",
+            "trigger": "wave_start",
+            "text": "The swarm is attacking from multiple directions. Hold the platform while the technician works.",
+            "optional": false
+        },
+        {
+            "id": "LSM_W4_002",
+            "stage": "wave_4",
+            "speaker": "TECHNICIAN",
+            "trigger": "technician_under_pressure",
+            "text": "I need a little more time! The power couplings are damaged.",
+            "optional": true
+        },
+        {
+            "id": "LSM_W4_003",
+            "stage": "wave_4",
+            "speaker": "TECHNICIAN",
+            "trigger": "enemies_near_technician",
+            "text": "They're too close! I can't work while they're on top of me!",
+            "optional": true
+        },
+        {
+            "id": "LSM_W4_004",
+            "stage": "wave_4",
+            "speaker": "TECHNICIAN",
+            "trigger": "objective_complete",
+            "text": "Power is restored. The passage is open.",
+            "optional": false
+        },
+        {
+            "id": "LSM_W4_005",
+            "stage": "wave_4",
+            "speaker": "INQUISITOR",
+            "trigger": "after_W4_004",
+            "text": "Proceed. We cannot allow this facility to remain in Tyranid hands.",
+            "optional": false
+        },
+        {
+            "id": "LSM_W5_001",
+            "stage": "wave_5",
+            "speaker": "TECHNICIAN",
+            "trigger": "explosive_bioforms_spotted",
+            "text": "By the Omnissiah... those bioforms are unstable!",
+            "optional": false
+        },
+        {
+            "id": "LSM_W5_002",
+            "stage": "wave_5",
+            "speaker": "INQUISITOR",
+            "trigger": "explosive_bioforms_spotted",
+            "text": "Maintain your distance when they begin to swell. Do not let them reach the squad.",
+            "optional": false
+        },
+        {
+            "id": "LSM_W5_003",
+            "stage": "wave_5",
+            "speaker": "TECHNICIAN",
+            "trigger": "wave_cleared",
+            "text": "The route ahead leads to the containment controls. We should be able to reach them from the next platform.",
+            "optional": false
+        },
+        {
+            "id": "LSM_W6_001",
+            "stage": "wave_6",
+            "speaker": "INQUISITOR",
+            "trigger": "wave_start",
+            "text": "More ranged organisms, accompanied by the unstable bioforms. Keep moving, and do not allow either to dictate your position.",
+            "optional": false
+        },
+        {
+            "id": "LSM_W6_002",
+            "stage": "wave_6",
+            "speaker": "TECHNICIAN",
+            "trigger": "wave_cleared",
+            "text": "I'm detecting unusual biological activity beyond the containment station. These readings are inconsistent. Something is interfering with my sensors.",
+            "optional": false
+        },
+        {
+            "id": "LSM_W6_003",
+            "stage": "wave_6",
+            "speaker": "INQUISITOR",
+            "trigger": "after_W6_002",
+            "text": "Then we will proceed carefully. Keep the route open.",
+            "optional": false
+        },
+        {
+            "id": "LSM_W7_001",
+            "stage": "wave_7",
+            "speaker": "TECHNICIAN",
+            "trigger": "toxic_bioforms_spotted",
+            "text": "Those ones are different. Their bio-signatures are producing a toxic compound!",
+            "optional": false
+        },
+        {
+            "id": "LSM_W7_002",
+            "stage": "wave_7",
+            "speaker": "INQUISITOR",
+            "trigger": "toxic_bioforms_spotted",
+            "text": "Do not let them remain in close proximity. Eliminate them before their toxins compromise the squad.",
+            "optional": false
+        },
+        {
+            "id": "LSM_W7_003",
+            "stage": "wave_7",
+            "speaker": "TECHNICIAN",
+            "trigger": "wave_cleared",
+            "text": "Contamination readings are increasing. Whatever is ahead is affecting the organisms around it.",
+            "optional": false
+        },
+        {
+            "id": "LSM_W7_004",
+            "stage": "wave_7",
+            "speaker": "INQUISITOR",
+            "trigger": "after_W7_003",
+            "text": "Or they are converging on it. Either way, we are close.",
+            "optional": false
+        },
+        {
+            "id": "LSM_W8_001",
+            "stage": "wave_8",
+            "speaker": "TECHNICIAN",
+            "trigger": "support_bioform_spotted",
+            "text": "There's a larger bioform among them. It's emitting some kind of signal.",
+            "optional": false
+        },
+        {
+            "id": "LSM_W8_002",
+            "stage": "wave_8",
+            "speaker": "TECHNICIAN",
+            "trigger": "support_bioform_heals_or_buffs",
+            "text": "It's reinforcing the others! The surrounding organisms are responding to it.",
+            "optional": false
+        },
+        {
+            "id": "LSM_W8_003",
+            "stage": "wave_8",
+            "speaker": "INQUISITOR",
+            "trigger": "support_bioform_spotted",
+            "text": "Then it is the priority target. Destroy it.",
+            "optional": false
+        },
+        {
+            "id": "LSM_W8_004",
+            "stage": "wave_8",
+            "speaker": "INQUISITOR",
+            "trigger": "wave_cleared",
+            "text": "Technician. Status.",
+            "optional": false
+        },
+        {
+            "id": "LSM_W8_005",
+            "stage": "wave_8",
+            "speaker": "TECHNICIAN",
+            "trigger": "after_W8_004",
+            "text": "The controls are ready. I can open the passage.",
+            "optional": false
+        },
+        {
+            "id": "LSM_W8_006",
+            "stage": "wave_8",
+            "speaker": "INQUISITOR",
+            "trigger": "after_W8_005",
+            "text": "Open it. We will deal with whatever is waiting beyond.",
+            "optional": false
+        },
+        {
+            "id": "LSM_BOSS_P1_001",
+            "stage": "boss_phase_1",
+            "speaker": "TECHNICIAN",
+            "trigger": "boss_revealed",
+            "text": "Throne preserve us... what is that?",
+            "optional": false
+        },
+        {
+            "id": "LSM_BOSS_P1_002",
+            "stage": "boss_phase_1",
+            "speaker": "INQUISITOR",
+            "trigger": "boss_revealed",
+            "text": "A Tyranid Warrior. But the readings from this organism are unlike anything recorded in the initial reports.",
+            "optional": false
+        },
+        {
+            "id": "LSM_BOSS_P1_003",
+            "stage": "boss_phase_1",
+            "speaker": "INQUISITOR",
+            "trigger": "after_BOSS_P1_002",
+            "text": "Do not underestimate it. Engage.",
+            "optional": false
+        },
+        {
+            "id": "LSM_BOSS_P1_004",
+            "stage": "boss_phase_1",
+            "speaker": "TECHNICIAN",
+            "trigger": "first_lava_steam_aoe",
+            "text": "Thermal discharge! The pipes are venting superheated steam!",
+            "optional": false
+        },
+        {
+            "id": "LSM_BOSS_P1_005",
+            "stage": "boss_phase_1",
+            "speaker": "INQUISITOR",
+            "trigger": "first_lava_steam_aoe",
+            "text": "Watch the floor. The machinery is still active.",
+            "optional": false
+        },
+        {
+            "id": "LSM_BOSS_P2_001",
+            "stage": "boss_phase_2",
+            "speaker": "SPACE_MARINE",
+            "trigger": "boss_becomes_invulnerable",
+            "text": "Our weapons aren't penetrating!",
+            "optional": true
+        },
+        {
+            "id": "LSM_BOSS_P2_002",
+            "stage": "boss_phase_2",
+            "speaker": "TECHNICIAN",
+            "trigger": "boss_becomes_invulnerable",
+            "text": "An energy field? That cannot be right. The readings are coming from the organism itself!",
+            "optional": false
+        },
+        {
+            "id": "LSM_BOSS_P2_003",
+            "stage": "boss_phase_2",
+            "speaker": "INQUISITOR",
+            "trigger": "boss_becomes_invulnerable",
+            "text": "So. The reports were not exaggerated.",
+            "optional": false
+        },
+        {
+            "id": "LSM_BOSS_P2_004",
+            "stage": "boss_phase_2",
+            "speaker": "INQUISITOR",
+            "trigger": "after_BOSS_P2_003",
+            "text": "Do not waste ammunition. Eliminate the supporting organisms while we determine how to breach its protection.",
+            "optional": false
+        },
+        {
+            "id": "LSM_BOSS_P2_005",
+            "stage": "boss_phase_2",
+            "speaker": "TECHNICIAN",
+            "trigger": "adds_cleared",
+            "text": "The field is still active. I'm detecting a connection to the industrial controls.",
+            "optional": false
+        },
+        {
+            "id": "LSM_BOSS_P2_006",
+            "stage": "boss_phase_2",
+            "speaker": "INQUISITOR",
+            "trigger": "after_BOSS_P2_005",
+            "text": "Then the machinery may be the answer. Find the controls.",
+            "optional": false
+        },
+        {
+            "id": "LSM_BOSS_P3_001",
+            "stage": "boss_phase_3",
+            "speaker": "TECHNICIAN",
+            "trigger": "consoles_activated_objective_revealed",
+            "text": "Those stations regulate the lava conduits! If we activate them, we can redirect the discharge into the chamber!",
+            "optional": false
+        },
+        {
+            "id": "LSM_BOSS_P3_002",
+            "stage": "boss_phase_3",
+            "speaker": "INQUISITOR",
+            "trigger": "after_BOSS_P3_001",
+            "text": "Do it. If the field is sustained by the organism, a thermal surge may destabilize it.",
+            "optional": false
+        },
+        {
+            "id": "LSM_BOSS_P3_003",
+            "stage": "boss_phase_3",
+            "speaker": "TECHNICIAN",
+            "trigger": "first_console_activated",
+            "text": "The first conduit is aligned. Activate the second station!",
+            "optional": false
+        },
+        {
+            "id": "LSM_BOSS_P3_004",
+            "stage": "boss_phase_3",
+            "speaker": "TECHNICIAN",
+            "trigger": "both_consoles_activated",
+            "text": "Both conduits are aligned! Triggering the discharge now!",
+            "optional": false
+        },
+        {
+            "id": "LSM_BOSS_P3_005",
+            "stage": "boss_phase_3",
+            "speaker": "INQUISITOR",
+            "trigger": "field_collapses",
+            "text": "The field is down! Destroy it before it can recover!",
+            "optional": false
+        },
+        {
+            "id": "LSM_END_001",
+            "stage": "ending",
+            "speaker": "TECHNICIAN",
+            "trigger": "boss_defeated",
+            "text": "The organism is dead. But... I can't explain what we just witnessed.",
+            "optional": false
+        },
+        {
+            "id": "LSM_END_002",
+            "stage": "ending",
+            "speaker": "INQUISITOR",
+            "trigger": "after_END_001",
+            "text": "No. You cannot.",
+            "optional": false
+        },
+        {
+            "id": "LSM_END_003",
+            "stage": "ending",
+            "speaker": "INQUISITOR",
+            "trigger": "after_END_002",
+            "text": "This incident will remain classified. Transmit all readings, recordings, and biological data to my ship. Nothing is to leave this facility without my authorization.",
+            "optional": false
+        },
+        {
+            "id": "LSM_END_004",
+            "stage": "ending",
+            "speaker": "INQUISITOR",
+            "trigger": "after_END_003",
+            "text": "You have fulfilled your mission, Space Marines. Extraction will be arranged.",
+            "optional": false
+        }
+    ]
+}

@@ -22,11 +22,21 @@ public:
 	TMap<FName, FInteractionOption> InteractionOptionsMap;
 
 	/** Blueprint implementable event to get interaction options */
-	UFUNCTION(BlueprintImplementableEvent)
+	UFUNCTION(BlueprintImplementableEvent, BlueprintCallable)
 	TArray<FInteractionOption> GetInteractionOptions(const FInteractionQuery InteractQuery);
 
+	/** Blueprint native event to get interaction widget attach component */
+	UFUNCTION(BlueprintNativeEvent, BlueprintPure)
+	USceneComponent* ProvideInteractionWidgetAttachComponentOverride();
+	
 	//~IInteractableTarget interface
 	virtual void GatherInteractionOptions(const FInteractionQuery& InteractQuery,
 	                                      FInteractionOptionBuilder& OptionBuilder) override;
+	virtual USceneComponent* GetInteractionWidgetAttachComponentOverride() override;
+	virtual EHorizontalAlignment GetInteractionWidgetHorizontalAlignment() override;
 	//~End of IInteractableTarget interface
+
+private:
+	UPROPERTY(EditDefaultsOnly, BlueprintReadOnly, meta=(AllowPrivateAccess="true"))
+	TEnumAsByte<EHorizontalAlignment> IndicatorAlignment = HAlign_Center;
 };

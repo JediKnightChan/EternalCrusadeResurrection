@@ -14,3 +14,18 @@ void ASimpleInteractableActor::GatherInteractionOptions(const FInteractionQuery&
 		OptionBuilder.AddInteractionOption(InteractionOption);
 	}
 }
+
+USceneComponent* ASimpleInteractableActor::ProvideInteractionWidgetAttachComponentOverride_Implementation()
+{
+	return nullptr;
+}
+
+USceneComponent* ASimpleInteractableActor::GetInteractionWidgetAttachComponentOverride()
+{
+	return ProvideInteractionWidgetAttachComponentOverride();
+}
+
+EHorizontalAlignment ASimpleInteractableActor::GetInteractionWidgetHorizontalAlignment()
+{
+	return IndicatorAlignment;
+}

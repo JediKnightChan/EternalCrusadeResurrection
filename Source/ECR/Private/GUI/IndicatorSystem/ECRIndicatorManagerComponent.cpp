@@ -50,3 +50,14 @@ void UECRIndicatorManagerComponent::RemoveIndicator(UIndicatorDescriptor* Indica
 		}
 	}
 }
+
+void UECRIndicatorManagerComponent::RemoveAllIndicators(FGameplayTag Category)
+{
+	for (auto Indicator : Indicators)
+	{
+		if (Indicator->GetCategory().MatchesTag(Category))
+		{
+			RemoveIndicator(Indicator);
+		}
+	}
+}

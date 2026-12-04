@@ -6,12 +6,17 @@
 #include "Gameplay/Interaction/InteractionStatics.h"
 #include "AbilitySystemBlueprintLibrary.h"
 #include "NativeGameplayTags.h"
+#include "GameFramework/GameplayMessageSubsystem.h"
 #include "GUI/IndicatorSystem/ECRIndicatorManagerComponent.h"
 #include "Gameplay/Player/ECRPlayerController.h"
 #include "GUI/IndicatorSystem/IndicatorDescriptor.h"
+#include "System/Messages/ECRVerbMessage.h"
 
 UE_DEFINE_GAMEPLAY_TAG_STATIC(TAG_Ability_Interaction_Activate, "Ability.Interaction.Activate");
 UE_DEFINE_GAMEPLAY_TAG_STATIC(TAG_Indicator_Category_Interaction, "GUI.Indicators.Category.Interaction");
+
+UE_DEFINE_GAMEPLAY_TAG_STATIC(TAG_Indicator_Event_Added, "GUI.Indicators.GameplayEvent.Added");
+UE_DEFINE_GAMEPLAY_TAG_STATIC(TAG_Indicator_Event_Removed, "GUI.Indicators.GameplayEvent.Removed");
 
 UECRGameplayAbility_Interact::UECRGameplayAbility_Interact(const FObjectInitializer& ObjectInitializer)
 	: Super(ObjectInitializer)
@@ -39,16 +44,37 @@ void UECRGameplayAbility_Interact::UpdateInteractions(const TArray<FInteractionO
 		{
 			if (UECRIndicatorManagerComponent* IndicatorManager = UECRIndicatorManagerComponent::GetComponent(PC))
 			{
+				TArray<UObject*> BroadcastedIndicatorDeletedObjects;
+				TArray<UObject*> BroadcastedIndicatorAddedObjects;
+
 				for (UIndicatorDescriptor* Indicator : Indicators)
 				{
+					if (!BroadcastedIndicatorDeletedObjects.Contains(Indicator->GetDataObject()))
+					{
+						FECRVerbMessage Message;
+						Message.Verb = TAG_Indicator_Event_Removed;
+						Message.Instigator = Indicator->GetDataObject();
+
+						UGameplayMessageSubsystem& MessageSystem = UGameplayMessageSubsystem::Get(GetWorld());
+						MessageSystem.BroadcastMessage(Message.Verb, Message);
+
+						BroadcastedIndicatorDeletedObjects.Add(Indicator->GetDataObject());
+					}
+
 					IndicatorManager->RemoveIndicator(Indicator);
 				}
 				Indicators.Reset();
 
+				int i = 0;
 				for (const FInteractionOption& InteractionOption : InteractiveOptions)
 				{
 					AActor* InteractableTargetActor = UInteractionStatics::GetActorFromInteractableTarget(
 						InteractionOption.InteractableTarget);
+
+					if (!InteractionOption.InteractableTarget)
+					{
+						continue;
+					}
 
 					TSoftClassPtr<UUserWidget> InteractionWidgetClass =
 						InteractionOption.InteractionWidgetClass.IsNull()
@@ -56,14 +82,37 @@ void UECRGameplayAbility_Interact::UpdateInteractions(const TArray<FInteractionO
 							: InteractionOption.InteractionWidgetClass;
 
 					UIndicatorDescriptor* Indicator = NewObject<UIndicatorDescriptor>();
-					Indicator->SetWantsNonDefaultHandling(true);
+					Indicator->SetWantsNonDefaultHandling(bIndicatorsWantNonDefaultInteraction);
 					Indicator->SetCategory(TAG_Indicator_Category_Interaction);
+					Indicator->SetHAlign(InteractionOption.InteractableTarget->GetInteractionWidgetHorizontalAlignment());
 					Indicator->SetDataObject(InteractableTargetActor);
-					Indicator->SetSceneComponent(InteractableTargetActor->GetRootComponent());
+
+					USceneComponent* AttachComponent = InteractionOption.InteractableTarget->GetInteractionWidgetAttachComponentOverride();
+					if (!AttachComponent)
+					{
+						AttachComponent = InteractableTargetActor->GetRootComponent();
+					}
+					Indicator->SetSceneComponent(AttachComponent);
+					Indicator->SetWorldPositionOffset({0, 0, -IndicatorNextWidgetOffset*i});
+					
 					Indicator->SetIndicatorClass(InteractionWidgetClass);
 					IndicatorManager->AddIndicator(Indicator);
 
 					Indicators.Add(Indicator);
+
+					if (!BroadcastedIndicatorAddedObjects.Contains(InteractableTargetActor))
+					{
+						FECRVerbMessage Message;
+						Message.Verb = TAG_Indicator_Event_Added;
+						Message.Instigator = InteractableTargetActor;
+
+						UGameplayMessageSubsystem& MessageSystem = UGameplayMessageSubsystem::Get(GetWorld());
+						MessageSystem.BroadcastMessage(Message.Verb, Message);
+
+						BroadcastedIndicatorAddedObjects.Add(InteractableTargetActor);
+					}
+
+					i += 1;
 				}
 			}
 		}

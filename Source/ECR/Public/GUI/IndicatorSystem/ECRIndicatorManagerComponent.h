@@ -28,6 +28,9 @@ public:
 	UFUNCTION(BlueprintCallable, Category = Indicator)
 	void RemoveIndicator(UIndicatorDescriptor* IndicatorDescriptor);
 
+	UFUNCTION(BlueprintCallable, Category = Indicator)
+	void RemoveAllIndicators(FGameplayTag Category);
+
 	UFUNCTION(BlueprintImplementableEvent)
 	void OnNonDefaultHandledIndicatorAdded(UIndicatorDescriptor* IndicatorDescriptor);
 

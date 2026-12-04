@@ -1,0 +1,836 @@
+{
+    "mission": "Forge of the Molten Vein",
+    "language": "en",
+    "model": "tts_models/multilingual/multi-dataset/xtts_v2",
+    "generation": {
+        "do_sample": false
+    },
+    "speakers": {
+        "INQUISITOR": "voices/inquisitor.wav",
+        "TECHNICIAN": "voices/technician.mp3",
+        "SPACE_MARINE": "voices/space_marine.wav",
+        "DORM_RECORDING": "voices/dorm_recording.mp3",
+        "HOSPITAL_RECORDING": "voices/hospital_recording.mp3"
+    },
+    "lines": [
+        {
+            "id": "LSM_OPEN_001",
+            "stage": "opening",
+            "speaker": "INQUISITOR",
+            "trigger": "mission_start",
+            "text": "Welcome to the lower levels of the Forge of the Molten Vein. This facility has ceased all communication with the Imperium. You will determine why.",
+            "optional": false,
+            "i": 0
+        },
+        {
+            "id": "LSM_OPEN_002",
+            "stage": "opening",
+            "speaker": "INQUISITOR",
+            "trigger": "after_OPEN_001",
+            "text": "I have suspicions concerning what happened here. For now, they are mine to keep.",
+            "optional": false,
+            "i": 1
+        },
+        {
+            "id": "LSM_OPEN_003",
+            "stage": "opening",
+            "speaker": "INQUISITOR",
+            "trigger": "lift_power_failure",
+            "text": "Your lift is losing power. We won't be able to evacuate you the way you came in.",
+            "optional": false,
+            "i": 2
+        },
+        {
+            "id": "LSM_OPEN_004",
+            "stage": "opening",
+            "speaker": "INQUISITOR",
+            "trigger": "player_exits_lift",
+            "text": "The personnel wing should connect to the facility's security hub. Reach it. We need access to the lower industrial passages.",
+            "optional": false,
+            "i": 3
+        },
+        {
+            "id": "LSM_OPEN_005",
+            "stage": "opening",
+            "speaker": "SPACE_MARINE",
+            "trigger": "first_tyranid_spotted",
+            "text": "Tyranids. Weapons free.",
+            "optional": false,
+            "i": 4
+        },
+        {
+            "id": "LSM_OPEN_006",
+            "stage": "opening",
+            "speaker": "INQUISITOR",
+            "trigger": "after_OPEN_006",
+            "text": "Tyranids. That confirms one of my suspicions.",
+            "optional": false,
+            "i": 5
+        },
+        {
+            "id": "LSM_DORM_001",
+            "stage": "dormitory",
+            "speaker": "INQUISITOR",
+            "trigger": "dormitory_wave_1_start",
+            "text": "This appears to have been a personnel shelter. Seems the workers were expecting an attack.",
+            "optional": false,
+            "i": 6
+        },
+        {
+            "id": "LSM_DORM_002",
+            "stage": "dormitory",
+            "speaker": "INQUISITOR",
+            "trigger": "dormitory_wave_1_complete",
+            "text": "The main security door is locked. Search the dormitory for an access console.",
+            "optional": false,
+            "i": 7
+        },
+        {
+            "id": "LSM_DORM_003",
+            "stage": "dormitory",
+            "speaker": "INQUISITOR",
+            "trigger": "access_console_found",
+            "text": "The door is under emergency lockdown. The security system won't release the lock while tyranids are in the area. Purge them.",
+            "optional": false,
+            "i": 8
+        },
+        {
+            "id": "LSM_DORM_004",
+            "stage": "dormitory",
+            "speaker": "INQUISITOR",
+            "trigger": "dormitory_wave_2_complete",
+            "text": "The containment system has released the dormitory lockdown. Proceed.",
+            "optional": false,
+            "i": 9
+        },
+        {
+            "id": "LSM_DORM_REC_001",
+            "stage": "dormitory",
+            "speaker": "DORM_RECORDING",
+            "trigger": "dormitory_recording_discovered",
+            "text": "They sealed the main corridor. Said it was temporary. That security would come for us. They never came.",
+            "optional": true,
+            "i": 10
+        },
+        {
+            "id": "LSM_DORM_REC_002",
+            "stage": "dormitory",
+            "speaker": "DORM_RECORDING",
+            "trigger": "dormitory_recording_discovered",
+            "text": "We've tried everything. This cursed door doesn't budge. Some of us are preparing explosives. If they won't let us out, we'll make our own way.",
+            "optional": true,
+            "i": 11
+        },
+        {
+            "id": "LSM_DORM_REC_003",
+            "stage": "dormitory",
+            "speaker": "DORM_RECORDING",
+            "trigger": "dormitory_recording_discovered",
+            "text": "Something is out there, we can hear it. Several people went to the upper floors and never returned. Emperor protect us...",
+            "optional": true,
+            "i": 12
+        },
+        {
+            "id": "LSM_HUB_001",
+            "stage": "security_hub",
+            "speaker": "INQUISITOR",
+            "trigger": "security_hub_first_entry",
+            "text": "This is the facility's security hub. Still operational. But we lack the authorization to use it.",
+            "optional": false,
+            "i": 13
+        },
+        {
+            "id": "LSM_HUB_002",
+            "stage": "security_hub",
+            "speaker": "INQUISITOR",
+            "trigger": "main_security_controls_examined",
+            "text": "I've located a facility technician stuck in the medical wing. Find him. We need his assistance to access the industrial section.",
+            "optional": false,
+            "i": 14
+        },
+        {
+            "id": "LSM_HOSP_001",
+            "stage": "hospital",
+            "speaker": "INQUISITOR",
+            "trigger": "hospital_wave_1_start",
+            "text": "Termagants. They're using the ventilation network to move through the ward. Watch the ceiling and surrounding passages.",
+            "optional": false,
+            "i": 15
+        },
+        {
+            "id": "LSM_HOSP_002",
+            "stage": "hospital",
+            "speaker": "INQUISITOR",
+            "trigger": "hospital_wave_1_complete",
+            "text": "The technician should be somewhere in this section. Find him.",
+            "optional": false,
+            "i": 16
+        },
+        {
+            "id": "LSM_HOSP_REC_001",
+            "stage": "hospital",
+            "speaker": "HOSPITAL_RECORDING",
+            "trigger": "hospital_recording_discovered",
+            "text": "Two patients with extensive lacerations are missing. Their records have been altered, and Command has ordered us to stop asking questions. But I know what I admitted.",
+            "optional": true,
+            "i": 17
+        },
+        {
+            "id": "LSM_HOSP_REC_002",
+            "stage": "hospital",
+            "speaker": "HOSPITAL_RECORDING",
+            "trigger": "hospital_recording_discovered",
+            "text": "There was some kind of incident in the dormitory. They brought in a maintenance technician under armed guard. He's injured and restrained. Nobody wants to tell me what happened.",
+            "optional": true,
+            "i": 18
+        },
+        {
+            "id": "LSM_HOSP_REC_003",
+            "stage": "hospital",
+            "speaker": "HOSPITAL_RECORDING",
+            "trigger": "hospital_recording_discovered",
+            "text": "I've performed a surgery on one of the injured workers. These wounds aren't from machinery. I've seen this pattern somewhere... in an old report. ",
+            "optional": true,
+            "i": 19
+        },
+        {
+            "id": "LSM_HOSP_REC_004",
+            "stage": "hospital",
+            "speaker": "HOSPITAL_RECORDING",
+            "trigger": "hospital_recording_discovered",
+            "text": "An organism that consumes and assimilates other life. Emperor, what was it called?",
+            "optional": true,
+            "i": 20
+        },
+        {
+            "id": "LSM_HOSP_REC_005",
+            "stage": "hospital",
+            "speaker": "HOSPITAL_RECORDING",
+            "trigger": "hospital_recording_discovered",
+            "text": "Wait, where are you taking me?!",
+            "optional": true,
+            "i": 21
+        },
+        {
+            "id": "LSM_HOSP_003",
+            "stage": "hospital",
+            "speaker": "TECHNICIAN",
+            "trigger": "technician_discovered",
+            "text": "Hey! Over here! Please, get me out before those creatures return.",
+            "optional": false,
+            "i": 22
+        },
+        {
+            "id": "LSM_HOSP_004",
+            "stage": "hospital",
+            "speaker": "INQUISITOR",
+            "trigger": "technician_discovered",
+            "text": "We will. Why were you put into a cell in the first place?",
+            "optional": false,
+            "i": 23
+        },
+        {
+            "id": "LSM_HOSP_005",
+            "stage": "hospital",
+            "speaker": "TECHNICIAN",
+            "trigger": "technician_release_started",
+            "text": "I disobeyed an order from Station Command. They had me locked up for it.",
+            "optional": false,
+            "i": 24
+        },
+        {
+            "id": "LSM_HOSP_006",
+            "stage": "hospital",
+            "speaker": "INQUISITOR",
+            "trigger": "hospital_wave_2_start",
+            "text": "Your situation will have to wait. More organisms entering the ward. Finish them before proceeding.",
+            "optional": false,
+            "i": 25
+        },
+        {
+            "id": "LSM_HOSP_007",
+            "stage": "hospital",
+            "speaker": "TECHNICIAN",
+            "trigger": "hospital_wave_2_start",
+            "text": "Wait! Something's coming!",
+            "optional": false,
+            "i": 26
+        },
+        {
+            "id": "LSM_HOSP_008",
+            "stage": "hospital",
+            "speaker": "INQUISITOR",
+            "trigger": "healer_miniboss_appears",
+            "text": "A Tyranid support organism. It emits biochemical stimuli that accelerate the swarm regeneration. It is the priority target. Destroy it.",
+            "optional": false,
+            "i": 27
+        },
+        {
+            "id": "LSM_HOSP_009",
+            "stage": "hospital",
+            "speaker": "TECHNICIAN",
+            "trigger": "healer_miniboss_appears",
+            "text": "It's keeping the others alive! Take that thing down!",
+            "optional": true,
+            "i": 28
+        },
+        {
+            "id": "LSM_HOSP_010",
+            "stage": "hospital",
+            "speaker": "INQUISITOR",
+            "trigger": "hospital_wave_2_complete",
+            "text": "The area is clear. Free the technician.",
+            "optional": false,
+            "i": 29
+        },
+        {
+            "id": "LSM_HOSP_011",
+            "stage": "hospital",
+            "speaker": "TECHNICIAN",
+            "trigger": "technician_freed",
+            "text": "Finally... I thought those creatures would get through eventually.",
+            "optional": false,
+            "i": 30
+        },
+        {
+            "id": "LSM_HOSP_012",
+            "stage": "hospital",
+            "speaker": "INQUISITOR",
+            "trigger": "after_HOSP_011",
+            "text": "Can you restore access to the security network?",
+            "optional": false,
+            "i": 31
+        },
+        {
+            "id": "LSM_HOSP_013",
+            "stage": "hospital",
+            "speaker": "TECHNICIAN",
+            "trigger": "after_HOSP_012",
+            "text": "The security hub? Yes. I created this system. I can get it working again.",
+            "optional": false,
+            "i": 32
+        },
+        {
+            "id": "LSM_HOSP_014",
+            "stage": "hospital",
+            "speaker": "INQUISITOR",
+            "trigger": "after_HOSP_013",
+            "text": "Then you will accompany the squad. Your knowledge may be essential to completing this operation.",
+            "optional": false,
+            "i": 33
+        },
+        {
+            "id": "LSM_HOSP_015",
+            "stage": "hospital",
+            "speaker": "TECHNICIAN",
+            "trigger": "after_HOSP_014",
+            "text": "I'll help. I just want to know if anyone else made it through.",
+            "optional": false,
+            "i": 34
+        },
+        {
+            "id": "LSM_HUB_006",
+            "stage": "security_hub_return",
+            "speaker": "TECHNICIAN",
+            "trigger": "security_hub_second_entry",
+            "text": "Here we are. The security network is still powered, but the authorization system has locked the main controls.",
+            "optional": false,
+            "i": 35
+        },
+        {
+            "id": "LSM_HUB_007",
+            "stage": "security_hub_return",
+            "speaker": "TECHNICIAN",
+            "trigger": "after_HUB_006",
+            "text": "Give me a moment. I need to bring the terminals online.",
+            "optional": false,
+            "i": 36
+        },
+        {
+            "id": "LSM_HUB_008",
+            "stage": "security_hub_return",
+            "speaker": "TECHNICIAN",
+            "trigger": "security_puzzle_activated",
+            "text": "All right. The stations are responding. But the authorization sequence requires a complicated verification process. If you complete it, I'll be able to confirm the lockdown removal.",
+            "optional": false,
+            "i": 37
+        },
+        {
+            "id": "LSM_HUB_009",
+            "stage": "security_hub_return",
+            "speaker": "INQUISITOR",
+            "trigger": "after_HUB_008",
+            "text": "Complete the sequence, Space Marines. We need access to the industrial passages.",
+            "optional": false,
+            "i": 38
+        },
+        {
+            "id": "LSM_HUB_PUZZLE_FAIL",
+            "stage": "security_hub_return",
+            "speaker": "TECHNICIAN",
+            "trigger": "security_puzzle_failed",
+            "text": "Authorization sequence was invalid. I reset it, so you can try again.",
+            "optional": false,
+            "i": 39
+        },
+        {
+            "id": "LSM_HUB_PUZZLE_FAIL_TIME",
+            "stage": "security_hub_return",
+            "speaker": "TECHNICIAN",
+            "trigger": "security_puzzle_failed",
+            "text": "You didn't complete the authorization sequence in time. I reset it, so you can go for another try.",
+            "optional": false,
+            "i": 40
+        },
+        {
+            "id": "LSM_HUB_PUZZLE_HINT_01",
+            "stage": "security_hub_return",
+            "speaker": "TECHNICIAN",
+            "trigger": "security_puzzle_failed",
+            "text": "Look at the computer. It shows the order of areas to remove the lockdown from.",
+            "optional": false,
+            "i": 41
+        },
+        {
+            "id": "LSM_HUB_PUZZLE_HINT_02",
+            "stage": "security_hub_return",
+            "speaker": "TECHNICIAN",
+            "trigger": "security_puzzle_failed",
+            "text": "Look at the computer. It shows the order of areas to remove the lockdown from. It has to be done pretty fast, so spread out.",
+            "optional": false,
+            "i": 42
+        },
+        {
+            "id": "LSM_HUB_010",
+            "stage": "security_hub_return",
+            "speaker": "TECHNICIAN",
+            "trigger": "security_puzzle_completed",
+            "text": "Authorization accepted. The lockdown has been removed.",
+            "optional": false,
+            "i": 43
+        },
+        {
+            "id": "LSM_HUB_011",
+            "stage": "security_hub_return",
+            "speaker": "INQUISITOR",
+            "trigger": "after_HUB_010",
+            "text": "Good. The route to the industrial section should now be accessible.",
+            "optional": false,
+            "i": 44
+        },
+        {
+            "id": "LSM_HUB_012",
+            "stage": "industrial_transition",
+            "speaker": "INQUISITOR",
+            "trigger": "industrial_section_entry",
+            "text": "Proceed. We must determine the extent of the infestation and secure the facility's production areas.",
+            "optional": false,
+            "i": 45
+        },
+        {
+            "id": "LSM_IND_001",
+            "stage": "industrial",
+            "speaker": "TECHNICIAN",
+            "trigger": "industrial_access_hall_entered",
+            "text": "This is the industrial access hall. The security controls should be right here.",
+            "optional": false,
+            "i": 46
+        },
+        {
+            "id": "LSM_IND_002",
+            "stage": "industrial",
+            "speaker": "TECHNICIAN",
+            "trigger": "industrial_access_console_activated",
+            "text": "Three locks disengaged. The industrial passage is open.",
+            "optional": false,
+            "i": 47
+        },
+        {
+            "id": "LSM_IND_003",
+            "stage": "industrial",
+            "speaker": "TECHNICIAN",
+            "trigger": "industrial_access_ambush_started",
+            "text": "Ambush! Emperor damn these monstrosities!",
+            "optional": false,
+            "i": 48
+        },
+        {
+            "id": "LSM_IND_004",
+            "stage": "industrial",
+            "speaker": "TECHNICIAN",
+            "trigger": "industrial_access_ambush_complete",
+            "text": "Come on. The industrial section is this way.",
+            "optional": false,
+            "i": 49
+        },
+        {
+            "id": "LSM_IND_005",
+            "stage": "industrial",
+            "speaker": "TECHNICIAN",
+            "trigger": "industrial_power_outage_discovered",
+            "text": "Seems the power is down. That's not right. This section should have its own emergency supply.",
+            "optional": false,
+            "i": 50
+        },
+        {
+            "id": "LSM_IND_006",
+            "stage": "industrial",
+            "speaker": "INQUISITOR",
+            "trigger": "after_IND_005",
+            "text": "Can you restore it?",
+            "optional": false,
+            "i": 51
+        },
+        {
+            "id": "LSM_IND_007",
+            "stage": "industrial",
+            "speaker": "TECHNICIAN",
+            "trigger": "after_IND_006",
+            "text": "I can reroute the power. The auxiliary controls are on the platform above the entrance. I need to get up there.",
+            "optional": false,
+            "i": 52
+        },
+        {
+            "id": "LSM_IND_008",
+            "stage": "industrial",
+            "speaker": "INQUISITOR",
+            "trigger": "after_IND_007",
+            "text": "Proceed. The squad will cover you.",
+            "optional": false,
+            "i": 53
+        },
+        {
+            "id": "LSM_IND_009",
+            "stage": "industrial",
+            "speaker": "TECHNICIAN",
+            "trigger": "explosive_hormagaunts_spawned",
+            "text": "By the Omnissiah... those bioforms are unstable!",
+            "optional": false,
+            "i": 54
+        },
+        {
+            "id": "LSM_IND_010",
+            "stage": "industrial",
+            "speaker": "INQUISITOR",
+            "trigger": "after_IND_009",
+            "text": "Maintain your distance when they begin to swell. Do not let them reach the squad.",
+            "optional": false,
+            "i": 55
+        },
+        {
+            "id": "LSM_IND_011",
+            "stage": "industrial",
+            "speaker": "TECHNICIAN",
+            "trigger": "industrial_power_repair_started",
+            "text": "The power couplings are damaged. I need a little more time.",
+            "optional": false,
+            "i": 56
+        },
+        {
+            "id": "LSM_IND_012",
+            "stage": "industrial",
+            "speaker": "INQUISITOR",
+            "trigger": "industrial_power_defense_wave_started",
+            "text": "The swarm is attacking from multiple directions. Hold the platform while the technician works.",
+            "optional": false,
+            "i": 57
+        },
+        {
+            "id": "LSM_IND_013",
+            "stage": "industrial",
+            "speaker": "TECHNICIAN",
+            "trigger": "industrial_power_repair_interrupted",
+            "text": "They're too close! I can't work while they're on top of me!",
+            "optional": false,
+            "i": 58
+        },
+        {
+            "id": "LSM_IND_014",
+            "stage": "industrial",
+            "speaker": "TECHNICIAN",
+            "trigger": "industrial_power_restored",
+            "text": "Power is restored.",
+            "optional": false,
+            "i": 59
+        },
+        {
+            "id": "LSM_IND_015",
+            "stage": "industrial",
+            "speaker": "INQUISITOR",
+            "trigger": "after_IND_014",
+            "text": "Good. We are close.",
+            "optional": false,
+            "i": 60
+        },
+        {
+            "id": "LSM_IND_016",
+            "stage": "industrial",
+            "speaker": "TECHNICIAN",
+            "trigger": "cosmetic_hormagaunt_swarm_seen",
+            "text": "By the Omnissiah... look at the numbers!",
+            "optional": true,
+            "i": 61
+        },
+        {
+            "id": "LSM_IND_017",
+            "stage": "industrial",
+            "speaker": "INQUISITOR",
+            "trigger": "after_IND_016",
+            "text": "I fear something far more sinister lurks in the depths of this facility.",
+            "optional": true,
+            "i": 62
+        },
+        {
+            "id": "LSM_IND_018",
+            "stage": "industrial",
+            "speaker": "TECHNICIAN",
+            "trigger": "next_control_station_route_discovered",
+            "text": "The main access gate is still sealed. There's a control station further ahead. I can open it from there.",
+            "optional": false,
+            "i": 63
+        },
+        {
+            "id": "LSM_IND_019",
+            "stage": "industrial",
+            "speaker": "INQUISITOR",
+            "trigger": "after_IND_018",
+            "text": "Do it.",
+            "optional": false,
+            "i": 64
+        },
+        {
+            "id": "LSM_IND_020",
+            "stage": "industrial",
+            "speaker": "TECHNICIAN",
+            "trigger": "industrial_sensor_anomaly_detected",
+            "text": "I'm detecting unusual biological activity further ahead. These readings are inconsistent. Something is interfering with my sensors.",
+            "optional": false,
+            "i": 65
+        },
+        {
+            "id": "LSM_IND_021",
+            "stage": "industrial",
+            "speaker": "INQUISITOR",
+            "trigger": "after_IND_020",
+            "text": "Can you determine what's causing it?",
+            "optional": false,
+            "i": 66
+        },
+        {
+            "id": "LSM_IND_022",
+            "stage": "industrial",
+            "speaker": "TECHNICIAN",
+            "trigger": "after_IND_021",
+            "text": "Not from here. But the readings are getting stronger as we approach the lower passages.",
+            "optional": false,
+            "i": 67
+        },
+        {
+            "id": "LSM_IND_023",
+            "stage": "industrial",
+            "speaker": "INQUISITOR",
+            "trigger": "after_IND_022",
+            "text": "Then we will proceed carefully.",
+            "optional": false,
+            "i": 68
+        },
+        {
+            "id": "LSM_IND_024",
+            "stage": "industrial",
+            "speaker": "TECHNICIAN",
+            "trigger": "main_access_gate_opened",
+            "text": "Access granted. The passage is open.",
+            "optional": false,
+            "i": 69
+        },
+        {
+            "id": "LSM_IND_025",
+            "stage": "industrial",
+            "speaker": "INQUISITOR",
+            "trigger": "after_IND_025",
+            "text": "Proceed. We are close to the source of this infestation.",
+            "optional": false,
+            "i": 70
+        },
+        {
+            "id": "LSM_BOSS_P1_001",
+            "stage": "boss_phase_1",
+            "speaker": "TECHNICIAN",
+            "trigger": "boss_revealed",
+            "text": "Throne preserve us... what is that?",
+            "optional": false,
+            "i": 71
+        },
+        {
+            "id": "LSM_BOSS_P1_002",
+            "stage": "boss_phase_1",
+            "speaker": "INQUISITOR",
+            "trigger": "boss_revealed",
+            "text": "A Tyranid Warrior. But the readings from this organism are unlike anything recorded in the initial reports.",
+            "optional": false,
+            "i": 72
+        },
+        {
+            "id": "LSM_BOSS_P1_003",
+            "stage": "boss_phase_1",
+            "speaker": "INQUISITOR",
+            "trigger": "after_BOSS_P1_002",
+            "text": "Do not underestimate it. Engage.",
+            "optional": false,
+            "i": 73
+        },
+        {
+            "id": "LSM_BOSS_P1_004",
+            "stage": "boss_phase_1",
+            "speaker": "TECHNICIAN",
+            "trigger": "first_lava_steam_aoe",
+            "text": "Thermal discharge! The pipes are venting superheated steam!",
+            "optional": false,
+            "i": 74
+        },
+        {
+            "id": "LSM_BOSS_P1_005",
+            "stage": "boss_phase_1",
+            "speaker": "INQUISITOR",
+            "trigger": "first_lava_steam_aoe",
+            "text": "Watch the floor. The machinery is still active.",
+            "optional": false,
+            "i": 75
+        },
+        {
+            "id": "LSM_BOSS_P2_001",
+            "stage": "boss_phase_2",
+            "speaker": "SPACE_MARINE",
+            "trigger": "boss_becomes_invulnerable",
+            "text": "Our weapons aren't penetrating!",
+            "optional": true,
+            "i": 76
+        },
+        {
+            "id": "LSM_BOSS_P2_002",
+            "stage": "boss_phase_2",
+            "speaker": "TECHNICIAN",
+            "trigger": "boss_becomes_invulnerable",
+            "text": "An energy field? That cannot be right. The readings are coming from the organism itself!",
+            "optional": false,
+            "i": 77
+        },
+        {
+            "id": "LSM_BOSS_P2_003",
+            "stage": "boss_phase_2",
+            "speaker": "INQUISITOR",
+            "trigger": "boss_becomes_invulnerable",
+            "text": "So. The reports were not exaggerated.",
+            "optional": false,
+            "i": 78
+        },
+        {
+            "id": "LSM_BOSS_P2_004",
+            "stage": "boss_phase_2",
+            "speaker": "INQUISITOR",
+            "trigger": "after_BOSS_P2_003",
+            "text": "Do not waste ammunition. Eliminate the supporting organisms while we determine how to breach its protection.",
+            "optional": false,
+            "i": 79
+        },
+        {
+            "id": "LSM_BOSS_P2_005",
+            "stage": "boss_phase_2",
+            "speaker": "TECHNICIAN",
+            "trigger": "adds_cleared",
+            "text": "The field is still active. I'm detecting a connection to the industrial controls.",
+            "optional": false,
+            "i": 80
+        },
+        {
+            "id": "LSM_BOSS_P2_006",
+            "stage": "boss_phase_2",
+            "speaker": "INQUISITOR",
+            "trigger": "after_BOSS_P2_005",
+            "text": "Then the machinery may be the answer. Find the controls.",
+            "optional": false,
+            "i": 81
+        },
+        {
+            "id": "LSM_BOSS_P3_001",
+            "stage": "boss_phase_3",
+            "speaker": "TECHNICIAN",
+            "trigger": "consoles_activated_objective_revealed",
+            "text": "Those stations regulate the lava conduits! If we activate them, we can redirect the discharge into the chamber!",
+            "optional": false,
+            "i": 82
+        },
+        {
+            "id": "LSM_BOSS_P3_002",
+            "stage": "boss_phase_3",
+            "speaker": "INQUISITOR",
+            "trigger": "after_BOSS_P3_001",
+            "text": "Do it. If the field is sustained by the organism, a thermal surge may destabilize it.",
+            "optional": false,
+            "i": 83
+        },
+        {
+            "id": "LSM_BOSS_P3_003",
+            "stage": "boss_phase_3",
+            "speaker": "TECHNICIAN",
+            "trigger": "first_console_activated",
+            "text": "The first conduit is aligned. Activate the second station!",
+            "optional": false,
+            "i": 84
+        },
+        {
+            "id": "LSM_BOSS_P3_004",
+            "stage": "boss_phase_3",
+            "speaker": "TECHNICIAN",
+            "trigger": "both_consoles_activated",
+            "text": "Both conduits are aligned! Triggering the discharge now!",
+            "optional": false,
+            "i": 85
+        },
+        {
+            "id": "LSM_BOSS_P3_005",
+            "stage": "boss_phase_3",
+            "speaker": "INQUISITOR",
+            "trigger": "field_collapses",
+            "text": "The field is down! Destroy it before it can recover!",
+            "optional": false,
+            "i": 86
+        },
+        {
+            "id": "LSM_END_001",
+            "stage": "ending",
+            "speaker": "TECHNICIAN",
+            "trigger": "boss_defeated",
+            "text": "The organism is dead. But... I can't explain what we just witnessed.",
+            "optional": false,
+            "i": 87
+        },
+        {
+            "id": "LSM_END_002",
+            "stage": "ending",
+            "speaker": "INQUISITOR",
+            "trigger": "after_END_001",
+            "text": "No. You cannot.",
+            "optional": false,
+            "i": 88
+        },
+        {
+            "id": "LSM_END_003",
+            "stage": "ending",
+            "speaker": "INQUISITOR",
+            "trigger": "after_END_002",
+            "text": "This incident will remain classified. Transmit all readings, recordings, and biological data to my ship. Nothing is to leave this facility without my authorization.",
+            "optional": false,
+            "i": 89
+        },
+        {
+            "id": "LSM_END_004",
+            "stage": "ending",
+            "speaker": "INQUISITOR",
+            "trigger": "after_END_003",
+            "text": "You have fulfilled your mission, Space Marines. Extraction will be arranged.",
+            "optional": false,
+            "i": 90
+        }
+    ]
+}

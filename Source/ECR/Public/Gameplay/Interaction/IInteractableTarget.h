@@ -13,9 +13,10 @@ struct FInteractionQuery;
 class FInteractionOptionBuilder
 {
 public:
-	FInteractionOptionBuilder(TScriptInterface<IInteractableTarget> InterfaceTargetScope, TArray<FInteractionOption>& InteractOptions)
+	FInteractionOptionBuilder(TScriptInterface<IInteractableTarget> InterfaceTargetScope,
+	                          TArray<FInteractionOption>& InteractOptions)
 		: Scope(InterfaceTargetScope)
-		, Options(InteractOptions)
+		  , Options(InteractOptions)
 	{
 	}
 
@@ -44,8 +45,18 @@ class IInteractableTarget
 
 public:
 	/**  */
-	virtual void GatherInteractionOptions(const FInteractionQuery& InteractQuery, FInteractionOptionBuilder& OptionBuilder) = 0;
+	virtual void GatherInteractionOptions(const FInteractionQuery& InteractQuery,
+	                                      FInteractionOptionBuilder& OptionBuilder) = 0;
 
 	/**  */
-	virtual void CustomizeInteractionEventData(const FGameplayTag& InteractionEventTag, FGameplayEventData& InOutEventData) { }
+	virtual USceneComponent* GetInteractionWidgetAttachComponentOverride() { return nullptr; };
+
+	/**  */
+	virtual EHorizontalAlignment GetInteractionWidgetHorizontalAlignment() { return HAlign_Center; };
+	/**  */
+
+	virtual void CustomizeInteractionEventData(const FGameplayTag& InteractionEventTag,
+	                                           FGameplayEventData& InOutEventData)
+	{
+	}
 };

@@ -1,0 +1,591 @@
+{
+    "mission": "Forge of the Molten Vein",
+    "language": "en",
+    "model": "tts_models/multilingual/multi-dataset/xtts_v2",
+    "generation": {
+        "do_sample": false
+    },
+    "speakers": {
+        "CHAOS_CHAMPION": "voices/chaos_champion.mp3",
+        "TECHNICIAN": "voices/technician.mp3",
+        "SPACE_MARINE": "voices/space_marine.wav"
+    },
+    "lines": [
+        {
+            "id": "CSM_OPEN_001",
+            "stage": "opening",
+            "speaker": "CHAOS_CHAMPION",
+            "trigger": "mission_start",
+            "text": "This forge is cut off from Imperial command. Good. We will find the weapons stores and take everything worth carrying.",
+            "optional": false,
+            "i": 0
+        },
+        {
+            "id": "CSM_OPEN_002",
+            "stage": "opening",
+            "speaker": "CHAOS_CHAMPION",
+            "trigger": "after_OPEN_001",
+            "text": "Do try not to embarrass the warband. I expect results, not excuses.",
+            "optional": false,
+            "i": 1
+        },
+        {
+            "id": "CSM_OPEN_003",
+            "stage": "opening",
+            "speaker": "CHAOS_CHAMPION",
+            "trigger": "lift_power_failure",
+            "text": "The power is down. Hold this position while I find another way into the facility.",
+            "optional": false,
+            "i": 2
+        },
+        {
+            "id": "CSM_OPEN_004",
+            "stage": "opening",
+            "speaker": "CHAOS_CHAMPION",
+            "trigger": "after_OPEN_003",
+            "text": "Secure the landing. We will find another way down.",
+            "optional": false,
+            "i": 3
+        },
+        {
+            "id": "CSM_WAVE1_001",
+            "stage": "wave_1",
+            "speaker": "SPACE_MARINE",
+            "trigger": "wave_1_first_contact",
+            "text": "Tyranids. Weapons free.",
+            "optional": true,
+            "i": 4
+        },
+        {
+            "id": "CSM_WAVE1_002",
+            "stage": "wave_1",
+            "speaker": "CHAOS_CHAMPION",
+            "trigger": "wave_1_completed",
+            "text": "Tyranids. So much for an uncontested raid.",
+            "optional": false,
+            "i": 5
+        },
+        {
+            "id": "CSM_WAVE1_003",
+            "stage": "wave_1",
+            "speaker": "CHAOS_CHAMPION",
+            "trigger": "after_WAVE1_002",
+            "text": "We've found an Imperial technician. This coward agreed to cooperate. He's heading your way. Keep him alive until he gets us inside.",
+            "optional": false,
+            "i": 6
+        },
+        {
+            "id": "CSM_WAVE2_001",
+            "stage": "wave_2",
+            "speaker": "CHAOS_CHAMPION",
+            "trigger": "wave_2_started",
+            "text": "More of them. Hold the landing. Try not to get yourselves killed before our pet arrives.",
+            "optional": false,
+            "i": 7
+        },
+        {
+            "id": "CSM_WAVE2_002",
+            "stage": "wave_2",
+            "speaker": "TECHNICIAN",
+            "trigger": "technician_approaching",
+            "text": "Please... don't shoot. I can show you another way down.",
+            "optional": false,
+            "i": 8
+        },
+        {
+            "id": "CSM_WAVE2_003",
+            "stage": "wave_2",
+            "speaker": "TECHNICIAN",
+            "trigger": "technician_arrived",
+            "text": "The lift can't be repaired. I know another route. Just... keep those things away from me.",
+            "optional": false,
+            "i": 9
+        },
+        {
+            "id": "CSM_WAVE2_004",
+            "stage": "wave_2",
+            "speaker": "CHAOS_CHAMPION",
+            "trigger": "after_WAVE2_003",
+            "text": "You heard this wretch. Guard him. If he dies, I'll hold you responsible.",
+            "optional": false,
+            "i": 10
+        },
+        {
+            "id": "CSM_WAVE2_005",
+            "stage": "wave_2",
+            "speaker": "TECHNICIAN",
+            "trigger": "after_WAVE2_004",
+            "text": "I need to access the power controls. Then I can open the route.",
+            "optional": false,
+            "i": 11
+        },
+        {
+            "id": "CSM_WAVE3_001",
+            "stage": "wave_3",
+            "speaker": "TECHNICIAN",
+            "trigger": "wave_3_ranged_contact",
+            "text": "They're firing from the walkways above us!",
+            "optional": false,
+            "i": 12
+        },
+        {
+            "id": "CSM_WAVE3_002",
+            "stage": "wave_3",
+            "speaker": "CHAOS_CHAMPION",
+            "trigger": "after_WAVE3_001",
+            "text": "Stop standing in the open, you fools. Clear the platform so he can work.",
+            "optional": false,
+            "i": 13
+        },
+        {
+            "id": "CSM_WAVE3_003",
+            "stage": "wave_3",
+            "speaker": "TECHNICIAN",
+            "trigger": "wave_3_completed",
+            "text": "The power went out in this sector. I have to fix it to open the passage.",
+            "optional": false,
+            "i": 14
+        },
+        {
+            "id": "CSM_WAVE3_004",
+            "stage": "wave_3",
+            "speaker": "CHAOS_CHAMPION",
+            "trigger": "after_WAVE3_003",
+            "text": "Do it. Or I will feed you to the tyranids.",
+            "optional": false,
+            "i": 15
+        },
+        {
+            "id": "CSM_WAVE4_001",
+            "stage": "wave_4",
+            "speaker": "CHAOS_CHAMPION",
+            "trigger": "wave_4_started",
+            "text": "They're trying to surround you. Hold the platform. Keep the technician alive.",
+            "optional": false,
+            "i": 16
+        },
+        {
+            "id": "CSM_WAVE4_002",
+            "stage": "wave_4",
+            "speaker": "TECHNICIAN",
+            "trigger": "technician_work_interrupted",
+            "text": "They're here! I can't work while they're attacking me!",
+            "optional": false,
+            "i": 17
+        },
+        {
+            "id": "CSM_WAVE4_003",
+            "stage": "wave_4",
+            "speaker": "CHAOS_CHAMPION",
+            "trigger": "after_WAVE4_002",
+            "text": "Stop cowering and get it working.",
+            "optional": false,
+            "i": 18
+        },
+        {
+            "id": "CSM_WAVE4_004",
+            "stage": "wave_4",
+            "speaker": "TECHNICIAN",
+            "trigger": "wave_4_completed",
+            "text": "It's working. The power is restored.",
+            "optional": false,
+            "i": 19
+        },
+        {
+            "id": "CSM_WAVE4_005",
+            "stage": "wave_4",
+            "speaker": "CHAOS_CHAMPION",
+            "trigger": "after_WAVE4_004",
+            "text": "Finally, move.",
+            "optional": false,
+            "i": 20
+        },
+        {
+            "id": "CSM_WAVE5_001",
+            "stage": "wave_5",
+            "speaker": "TECHNICIAN",
+            "trigger": "wave_5_explosive_contact",
+            "text": "Those ones are swelling... They're going to explode!",
+            "optional": false,
+            "i": 21
+        },
+        {
+            "id": "CSM_WAVE5_002",
+            "stage": "wave_5",
+            "speaker": "CHAOS_CHAMPION",
+            "trigger": "after_WAVE5_001",
+            "text": "Keep your distance. I will not lose the weapons to a pack of exploding vermin.",
+            "optional": false,
+            "i": 22
+        },
+        {
+            "id": "CSM_WAVE5_003",
+            "stage": "wave_5",
+            "speaker": "CHAOS_CHAMPION",
+            "trigger": "explosion_near_objective",
+            "text": "Watch where you stand! I need that machinery intact.",
+            "optional": true,
+            "i": 23
+        },
+        {
+            "id": "CSM_WAVE5_004",
+            "stage": "wave_5",
+            "speaker": "TECHNICIAN",
+            "trigger": "wave_5_completed",
+            "text": "The containment controls are ahead. If they still work, I can open the sealed passage.",
+            "optional": false,
+            "i": 24
+        },
+        {
+            "id": "CSM_WAVE5_005",
+            "stage": "wave_5",
+            "speaker": "CHAOS_CHAMPION",
+            "trigger": "after_WAVE5_004",
+            "text": "Then get them working, wretch.",
+            "optional": false,
+            "i": 25
+        },
+        {
+            "id": "CSM_WAVE6_001",
+            "stage": "wave_6",
+            "speaker": "CHAOS_CHAMPION",
+            "trigger": "wave_6_started",
+            "text": "Ranged and explosive organisms. Adapt.",
+            "optional": false,
+            "i": 26
+        },
+        {
+            "id": "CSM_WAVE6_002",
+            "stage": "wave_6",
+            "speaker": "TECHNICIAN",
+            "trigger": "wave_6_completed",
+            "text": "Oh no... Something beyond the containment station is interfering with the sensors.",
+            "optional": false,
+            "i": 27
+        },
+        {
+            "id": "CSM_WAVE6_003",
+            "stage": "wave_6",
+            "speaker": "CHAOS_CHAMPION",
+            "trigger": "after_WAVE6_002",
+            "text": "Shut your mouth and open the passage. We will deal with it ourselves.",
+            "optional": false,
+            "i": 28
+        },
+        {
+            "id": "CSM_WAVE7_001",
+            "stage": "wave_7",
+            "speaker": "TECHNICIAN",
+            "trigger": "wave_7_poison_contact",
+            "text": "Those ones are producing toxins. Don't get near them... or their remains.",
+            "optional": false,
+            "i": 29
+        },
+        {
+            "id": "CSM_WAVE7_002",
+            "stage": "wave_7",
+            "speaker": "CHAOS_CHAMPION",
+            "trigger": "after_WAVE7_001",
+            "text": "Then don't let them reach you. Kill them before they contaminate the route.",
+            "optional": false,
+            "i": 30
+        },
+        {
+            "id": "CSM_WAVE7_003",
+            "stage": "wave_7",
+            "speaker": "TECHNICIAN",
+            "trigger": "wave_7_completed",
+            "text": "The contamination readings are rising. Something ahead is affecting the swarm.",
+            "optional": false,
+            "i": 31
+        },
+        {
+            "id": "CSM_WAVE7_004",
+            "stage": "wave_7",
+            "speaker": "CHAOS_CHAMPION",
+            "trigger": "after_WAVE7_003",
+            "text": "Whatever it is, this vermin stands between us and the weapons. Keep working.",
+            "optional": false,
+            "i": 32
+        },
+        {
+            "id": "CSM_WAVE8_001",
+            "stage": "wave_8",
+            "speaker": "TECHNICIAN",
+            "trigger": "wave_8_support_contact",
+            "text": "That larger one... it's emitting some kind of signal.",
+            "optional": false,
+            "i": 33
+        },
+        {
+            "id": "CSM_WAVE8_002",
+            "stage": "wave_8",
+            "speaker": "CHAOS_CHAMPION",
+            "trigger": "after_WAVE8_002",
+            "text": "A support organism. Kill it first. I will not have you fighting the same beasts twice because you ignored the one sustaining them.",
+            "optional": false,
+            "i": 34
+        },
+        {
+            "id": "CSM_WAVE8_004",
+            "stage": "wave_8",
+            "speaker": "CHAOS_CHAMPION",
+            "trigger": "support_organism_killed",
+            "text": "Better. Technician, open the passage.",
+            "optional": false,
+            "i": 35
+        },
+        {
+            "id": "CSM_WAVE8_005",
+            "stage": "wave_8",
+            "speaker": "TECHNICIAN",
+            "trigger": "containment_controls_ready",
+            "text": "The controls are ready. Opening now.",
+            "optional": false,
+            "i": 36
+        },
+        {
+            "id": "CSM_CHOICE_001",
+            "stage": "technician_choice",
+            "speaker": "CHAOS_CHAMPION",
+            "trigger": "boss_path_opened",
+            "text": "Finally. Now you can decide what to do with your guide. He has served his purpose.",
+            "optional": false,
+            "i": 37
+        },
+        {
+            "id": "CSM_CHOICE_002",
+            "stage": "technician_choice",
+            "speaker": "TECHNICIAN",
+            "trigger": "boss_path_opened",
+            "text": "Please... I've done what you asked. Let me live.",
+            "optional": false,
+            "i": 38
+        },
+        {
+            "id": "CSM_CHOICE_SPARE_001",
+            "stage": "technician_choice",
+            "speaker": "TECHNICIAN",
+            "trigger": "technician_spared",
+            "text": "You're... letting me go? I won't cause you trouble.",
+            "optional": false,
+            "i": 39
+        },
+        {
+            "id": "CSM_CHOICE_KILL_001",
+            "stage": "technician_choice",
+            "speaker": "CHAOS_CHAMPION",
+            "trigger": "after_technician_killed",
+            "text": "Now move. Perhaps you'll manage the next room yourselves.",
+            "optional": false,
+            "i": 40
+        },
+        {
+            "id": "CSM_BOSS1_001",
+            "stage": "boss_phase_1",
+            "speaker": "TECHNICIAN",
+            "trigger": "boss_first_contact",
+            "text": "Throne preserve us... what is that?",
+            "optional": false,
+            "i": 41
+        },
+        {
+            "id": "CSM_BOSS1_SPARE_001",
+            "stage": "boss_phase_1",
+            "speaker": "CHAOS_CHAMPION",
+            "trigger": "after_boss_first_contact_technician_alive",
+            "text": "A Warrior. You have your answer, wretch. Now make yourself useful.",
+            "optional": false,
+            "i": 42
+        },
+        {
+            "id": "CSM_BOSS1_SPARE_002",
+            "stage": "boss_phase_1",
+            "speaker": "TECHNICIAN",
+            "trigger": "after_BOSS1_SPARE_001",
+            "text": "The floor in the next room is unstable. Make sure you watch where you stand.",
+            "optional": false,
+            "i": 43
+        },
+        {
+            "id": "CSM_BOSS1_SPARE_003",
+            "stage": "boss_phase_1",
+            "speaker": "CHAOS_CHAMPION",
+            "trigger": "after_BOSS1_SPARE_002",
+            "text": "There. Even a mortal can be useful. Try not to look less competent than him.",
+            "optional": false,
+            "i": 44
+        },
+        {
+            "id": "CSM_BOSS1_KILL_001",
+            "stage": "boss_phase_1",
+            "speaker": "CHAOS_CHAMPION",
+            "trigger": "boss_first_contact_technician_dead",
+            "text": "A Tyranid Warrior. Larger than the rest, but still meat.",
+            "optional": false,
+            "i": 45
+        },
+        {
+            "id": "CSM_BOSS1_002",
+            "stage": "boss_phase_1",
+            "speaker": "CHAOS_CHAMPION",
+            "trigger": "boss_combat_started",
+            "text": "Destroy him! Or you will regret you haven't died here.",
+            "optional": false,
+            "i": 46
+        },
+        {
+            "id": "CSM_BOSS1_003",
+            "stage": "boss_phase_1",
+            "speaker": "CHAOS_CHAMPION",
+            "trigger": "lava_steam_aoe_first",
+            "text": "Superheated steam. Watch your footing. I will not tolerate losses to a malfunctioning pipe.",
+            "optional": false,
+            "i": 47
+        },
+        {
+            "id": "CSM_BOSS2_001",
+            "stage": "boss_phase_2",
+            "speaker": "SPACE_MARINE",
+            "trigger": "boss_shield_activated",
+            "text": "Our weapons aren't penetrating!",
+            "optional": true,
+            "i": 48
+        },
+        {
+            "id": "CSM_BOSS2_SPARE_001",
+            "stage": "boss_phase_2",
+            "speaker": "TECHNICIAN",
+            "trigger": "after_boss_shield_activated_technician_alive",
+            "text": "The field... it's coming from the creature itself!",
+            "optional": false,
+            "i": 49
+        },
+        {
+            "id": "CSM_BOSS2_SPARE_002",
+            "stage": "boss_phase_2",
+            "speaker": "CHAOS_CHAMPION",
+            "trigger": "after_BOSS2_SPARE_001",
+            "text": "So the beast has a trick. Stop wasting shots and deal with the lesser organisms.",
+            "optional": false,
+            "i": 50
+        },
+        {
+            "id": "CSM_BOSS2_KILL_001",
+            "stage": "boss_phase_2",
+            "speaker": "CHAOS_CHAMPION",
+            "trigger": "boss_shield_activated_technician_dead",
+            "text": "Your weapons are doing nothing. Stop wasting ammunition and eliminate the supporting organisms. Surely you can manage that much.",
+            "optional": false,
+            "i": 51
+        },
+        {
+            "id": "CSM_BOSS2_002",
+            "stage": "boss_phase_2",
+            "speaker": "CHAOS_CHAMPION",
+            "trigger": "boss_adds_defeated_shield_active",
+            "text": "The field remains. Look to the machinery.",
+            "optional": false,
+            "i": 52
+        },
+        {
+            "id": "CSM_BOSS3_001",
+            "stage": "boss_phase_3",
+            "speaker": "CHAOS_CHAMPION",
+            "trigger": "lava_controls_activated",
+            "text": "Those control stations regulate the lava conduits. Activate them. If the beast can be harmed, we will find out how.",
+            "optional": false,
+            "i": 53
+        },
+        {
+            "id": "CSM_BOSS3_002",
+            "stage": "boss_phase_3",
+            "speaker": "CHAOS_CHAMPION",
+            "trigger": "lava_console_1_activated",
+            "text": "One conduit aligned. Activate the second.",
+            "optional": false,
+            "i": 54
+        },
+        {
+            "id": "CSM_BOSS3_SPARE_001",
+            "stage": "boss_phase_3",
+            "speaker": "TECHNICIAN",
+            "trigger": "lava_console_2_activated_technician_alive",
+            "text": "Both conduits are aligned! The discharge should bring the field down!",
+            "optional": false,
+            "i": 55
+        },
+        {
+            "id": "CSM_BOSS3_KILL_001",
+            "stage": "boss_phase_3",
+            "speaker": "CHAOS_CHAMPION",
+            "trigger": "lava_console_2_activated_technician_dead",
+            "text": "Both conduits are aligned. Discharge!",
+            "optional": false,
+            "i": 56
+        },
+        {
+            "id": "CSM_BOSS3_003",
+            "stage": "boss_phase_3",
+            "speaker": "CHAOS_CHAMPION",
+            "trigger": "boss_shield_collapsed",
+            "text": "The shield is down! Finish it!",
+            "optional": false,
+            "i": 57
+        },
+        {
+            "id": "CSM_END_001",
+            "stage": "ending",
+            "speaker": "CHAOS_CHAMPION",
+            "trigger": "boss_defeated",
+            "text": "Finally. The beast is dead, and the route is clear.",
+            "optional": false,
+            "i": 58
+        },
+        {
+            "id": "CSM_END_002",
+            "stage": "ending",
+            "speaker": "CHAOS_CHAMPION",
+            "trigger": "after_END_001",
+            "text": "Now I can attend to the actual purpose of this raid. The forge's weapons stores are finally ours.",
+            "optional": false,
+            "i": 59
+        },
+        {
+            "id": "CSM_END_003",
+            "stage": "ending",
+            "speaker": "CHAOS_CHAMPION",
+            "trigger": "after_END_001",
+            "text": "Today you have proved yourself worthy. I'll make sure the warband doesn't forget it.",
+            "optional": false,
+            "i": 60
+        },
+        {
+            "id": "CSM_ZONE_001",
+            "stage": "zone_defense",
+            "speaker": "CHAOS_CHAMPION",
+            "trigger": "zone_compromised",
+            "text": "The xenos are overrunning your position. Hold the ground you've been given.",
+            "optional": false,
+            "i": 61
+        },
+        {
+            "id": "CSM_ZONE_002",
+            "stage": "zone_defense",
+            "speaker": "CHAOS_CHAMPION",
+            "trigger": "zone_recovery",
+            "text": "Back to the shaft! I will not have the warband trapped down there because of your incompetence.",
+            "optional": false,
+            "i": 62
+        },
+        {
+            "id": "CSM_ZONE_003",
+            "stage": "zone_defense",
+            "speaker": "CHAOS_CHAMPION",
+            "trigger": "zone_failed",
+            "text": "They've breached the position. Pathetic. Fall back.",
+            "optional": false,
+            "i": 63
+        }
+    ]
+}

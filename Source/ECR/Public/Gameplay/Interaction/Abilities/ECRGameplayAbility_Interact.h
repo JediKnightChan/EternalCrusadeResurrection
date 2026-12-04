@@ -47,6 +47,15 @@ protected:
 	UPROPERTY(EditDefaultsOnly, BlueprintReadOnly, meta=(AllowPrivateAccess="true"))
 	float InteractionScanRange = 500;
 
+	UPROPERTY(EditDefaultsOnly, BlueprintReadOnly, meta=(AllowPrivateAccess="true"))
+	bool bIndicatorsWantNonDefaultInteraction = false;
+
+	UPROPERTY(EditDefaultsOnly, BlueprintReadOnly, meta=(AllowPrivateAccess="true"))
+	TEnumAsByte<EHorizontalAlignment> IndicatorWidgetAlignment = HAlign_Center;
+
+	UPROPERTY(EditDefaultsOnly, BlueprintReadOnly, meta=(AllowPrivateAccess="true"))
+	double IndicatorNextWidgetOffset = 100.0f;
+
 	UPROPERTY(EditDefaultsOnly)
 	TSoftClassPtr<UUserWidget> DefaultInteractionWidgetClass;
 };
